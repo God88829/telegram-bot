@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+pymongo
+dnspython
+apscheduler
+flask
+python-dotenv
+requests
+certifi
